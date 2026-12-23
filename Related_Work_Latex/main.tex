@@ -1,0 +1,72 @@
+\documentclass[twocolumn,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper, margin=0.8in, columnsep=0.24in]{geometry}
+\usepackage{mathptmx}
+\usepackage[scaled=0.90]{helvet}
+\usepackage{courier}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[numbers,sort&compress,square]{natbib}
+
+\definecolor{citeblue}{RGB}{20, 65, 140}
+\usepackage[
+  colorlinks=true,
+  linkcolor=citeblue,
+  citecolor=citeblue,
+  urlcolor=citeblue
+]{hyperref}
+
+% IEEE / FINKI Roman Section & Alphabetic Subsection Formatting
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.6ex plus 0.4ex minus 0.2ex}{0.8ex plus 0.2ex}
+
+\titleformat{\subsection}{\normalsize\itshape\bfseries\raggedright}{\thesubsection.}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{1.3ex plus 0.3ex minus 0.2ex}{0.5ex plus 0.1ex}
+
+\titlespacing*{\paragraph}{0pt}{1.0ex plus 0.2ex minus 0.1ex}{0.5em}
+
+\setlength{\bibsep}{2.8pt plus 0.3ex}
+\raggedbottom
+
+\title{\Large\bfseries Parallel Training Set Preparation for LLM Pre-Training}
+\author{%
+  \begin{tabular}{@{}c@{\hspace{2.2em}}c@{}}
+    \textbf{Maksim Kirandjiski} & \textbf{Vladimir Zdraveski} \\
+    {\footnotesize\texttt{maksim.kirandzhiski@students.finki.ukim.mk}} & {\footnotesize\texttt{vladimir.zdraveski@finki.ukim.mk}}
+  \end{tabular}\\[0.8ex]
+  {\normalsize Faculty of Computer Science and Engineering}\\
+  {\normalsize Ss.\ Cyril and Methodius University in Skopje, Skopje, North Macedonia}%
+}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+% --- Uncomment Section I below (and remove \setcounter{section}{1}) when writing the full paper ---
+% \section{Introduction}
+% \input{sections/introduction}
+
+% Number Related Work as Section II while Introduction is not yet included:
+\setcounter{section}{1}
+\input{sections/related_work}
+
+% --- Future sections for the full project paper ---
+% \section{System Architecture and Methodology}
+% \section{Experimental Evaluation}
+% \section{Conclusion}
+
+\small
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}
